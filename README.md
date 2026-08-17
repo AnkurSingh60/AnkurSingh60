@@ -3,7 +3,9 @@
 ### Data Engineer | AWS | Databricks | PySpark | SQL
 
 
-[🚀 GitHub Banner Preview](https://chatgpt.com/s/m_6a834cdf73048191a638d53f3d0ebfef)
+<p align="center">
+  <img src="./banner.png" width="100%">
+</p>
 
 <!--
 **AnkurSingh60/AnkurSingh60** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
