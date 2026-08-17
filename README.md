@@ -21,3 +21,14 @@ SQL | Python | PySpark | Hadoop |
 Airflow | AWS | Databricks | 
 Power BI | Git | Linux
 
+
+## 🚀 Featured Projects
+- AWS Movies Engineering Pipeline
+- ElectroHub Sales Analysis
+- HR Analytics Dashboard
+- Databricks CDC Merchant Aggregation
+
+## 📫 Connect With Me
+- LinkedIn: https://tinyurl.com/LinkdinAnkurSingh
+- Email: ankursinggh75@gmail.com
+
